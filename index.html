@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth;">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PortfolioNG | The Smart Portfolio Built for African Freelancers</title>
+  <meta name="description" content="Showcase your work, book local & international clients, and receive payments securely via Paystack. The smart portfolio platform built for African freelancers.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <svg width="160" height="36" viewBox="0 0 160 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="28" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="26" fill="#112340">Portfolio<tspan fill="#1D63ED">NG</tspan></text>
+        </svg>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#analytics" class="nav-link">Analytics</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+      </div>
+      <div class="nav-actions">
+        <a href="login.html" class="nav-login-btn">Login</a>
+        <a href="signup.html" class="nav-cta-btn">Get Started</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#features" class="mobile-link">Features</a>
+      <a href="#analytics" class="mobile-link">Analytics</a>
+      <a href="#pricing" class="mobile-link">Pricing</a>
+      <div class="mobile-actions">
+        <a href="login.html" class="nav-login-btn">Login</a>
+        <a href="signup.html" class="nav-cta-btn">Get Started</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            <span class="badge-text">NOW LIVE IN AFRICA</span>
+          </div>
+          <h1 class="hero-title">
+            The Smart Portfolio Built for <span class="text-primary">African Freelancers</span>
+          </h1>
+          <p class="hero-subtitle">
+            Showcase your work, book local &amp; international clients, and receive payments securely via Paystack. No Stripe or PayPal issues required.
+          </p>
+          <div class="hero-actions">
+            <a href="signup.html" class="primary-btn hero-claim-btn">Claim Your Link</a>
+            <div class="hero-username-input">
+              <span class="username-prefix">portfoliong.com/</span>
+              <input type="text" placeholder="username" id="usernameInput" aria-label="Choose your username">
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-card-wrapper">
+            <div class="hero-card-glow"></div>
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXhOMNgANpgzbqLVNZrLRmvQYwOZ6Nd2rDH38KRL_3PfslHFAsavu2_GK7DHFKEJKqWG-SranGxYRc67uu9YM7CxPk4VGVn9mbGWkOO124GNNGLGPgVob-oWWlYviJyvEJuH7S7W86WpYWxqi8EKddLQNCPLIBZzOObLhEyRNKyphJqwEtioKQg5TBIezdaPOSDQc548hzfjyNofrVVSC-Rv0ZomCsIMOhz92lrvv3EQaho_dwGuRAaA" alt="PortfolioNG platform showcase showing a creative portfolio and payment interface" class="hero-image" loading="eager">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOCIAL PROOF -->
+    <section class="social-proof">
+      <div class="container">
+        <div class="proof-content">
+          <div class="avatar-stack">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVPemjddbc0qPZEi0WX4ydTocx9vJNA0QAlRN9F3r8TA_ynLMKtR49osd9j2ttFY5PMkhheGPnel1wUv3DaiTgzU7cAHl8DkDR5p5aljKMgT_Z3U9iH5AWDn2DGJE-uJpLF6aWAdINoJTx1MaS-RNtOe_18tWQ75DX2bJJiCPbQpCznPPK0GRKE2Ue0JXnoNPj7apebY3q244xMzU3XR_mmdmjrc1L-kpGPS1jly_ujkshUdnobxMriQ" alt="African creator profile" class="avatar" loading="lazy">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAA1QOI-VafBs4y8J-1KmXHpTZgAGLveVhjxN_gMg3ZUGJAQxbYUaElrz0pyYxUbT2gwdyhd02g9jKTAk0X8dNZbMbcoNrJv7bNRvP0p24BBNF1k6OV-PwjWyT2MeVeUjDBVA-fvLKdLYrA5McvJ3RPHcU7t4et8vs5-KU47uuby3YBZSRQYfPrLP5kxx7esvqVytLQuw3-onR777EiPF6g1tSeVc4gdnTLE9OTLfVgLSJzWx3SaNTDIA" alt="African creator profile" class="avatar" loading="lazy">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiYpTgBaUJFokhBEX-bkHsUElS7jBgKBfhXl4v6Y-fsL-tDCSbSJ9dvj0XX_Ugn8JJAX5fdB7htyeQrc87IgXp3BvsJE-4iCeDtRQznzhj5kJTRKVX5U89HwTUdURzhYZz77vaffhb_7noiLk48UeoYW7-IYLnCPr7cJxP9fWAgxbyhU6K-91PFosEq00o-Z3ZoTf9fgCvLqWfHabHeecz2ST1R1uuDUbt_jvB73-mqdn_ZSx4BJhe8Q" alt="African creator profile" class="avatar" loading="lazy">
+          </div>
+          <p class="proof-text">Built by creators, <strong>trusted by 10,000+ talent across Africa</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features-section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Engineered for Performance</h2>
+          <p class="section-subtitle">Enterprise-grade tools designed to handle the complexities of modern creative operations.</p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <span class="material-symbols-outlined">architecture</span>
+            </div>
+            <h3 class="feature-title">Architecture Ready</h3>
+            <p class="feature-desc">Deploy high-end, responsive layouts designed specifically for African aesthetics and global standards.</p>
+            <a href="#" class="feature-link">Explore Templates <span class="material-symbols-outlined arrow">arrow_forward</span></a>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <span class="material-symbols-outlined">payments</span>
+            </div>
+            <h3 class="feature-title">Financial Operations</h3>
+            <p class="feature-desc">Direct Paystack settlement. Accept Card, Bank Transfer, or USSD without international gateway friction.</p>
+            <a href="#" class="feature-link">View Integrations <span class="material-symbols-outlined arrow">arrow_forward</span></a>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <span class="material-symbols-outlined">groups</span>
+            </div>
+            <h3 class="feature-title">Team Collaboration</h3>
+            <p class="feature-desc">Multi-seat licenses with granular permission controls for agencies and creative studios.</p>
+            <a href="#" class="feature-link">Enterprise Access <span class="material-symbols-outlined arrow">arrow_forward</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ANALYTICS SECTION -->
+    <section class="analytics-section" id="analytics">
+      <div class="container">
+        <div class="analytics-grid">
+          <div class="analytics-content">
+            <h2 class="section-title">Advanced Earnings Intelligence</h2>
+            <p class="analytics-desc">Gain deep insights into your revenue streams. Our "Pro" dashboard provides real-time forecasting, client retention metrics, and cross-border currency conversion tracking.</p>
+            <div class="analytics-stats">
+              <div class="stat-item">
+                <div class="stat-value">₦2.4M</div>
+                <div class="stat-label">AVG. AGENCY REVENUE</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-value">14%</div>
+                <div class="stat-label">MOM GROWTH RATE</div>
+              </div>
+            </div>
+          </div>
+          <div class="analytics-chart-card">
+            <div class="chart-header">
+              <h4 class="chart-title">Revenue Distribution (Q3)</h4>
+              <span class="material-symbols-outlined chart-more">more_horiz</span>
+            </div>
+            <div class="chart-bars">
+              <div class="bar-group">
+                <div class="bar" style="height: 65%;" data-tooltip="₦450k"></div>
+                <div class="bar" style="height: 45%;"></div>
+                <div class="bar" style="height: 85%;"></div>
+                <div class="bar" style="height: 35%;"></div>
+                <div class="bar" style="height: 100%;"></div>
+                <div class="bar" style="height: 55%;"></div>
+                <div class="bar" style="height: 40%;"></div>
+              </div>
+              <div class="chart-labels">
+                <span>Design Services</span>
+                <span>Retainers</span>
+                <span>Consultations</span>
+                <span>Workshops</span>
+              </div>
+            </div>
+            <div class="chart-summary">
+              <div class="summary-item">
+                <div class="summary-value">₦1.2M</div>
+                <div class="summary-label">LOCAL (NGN)</div>
+              </div>
+              <div class="summary-item">
+                <div class="summary-value">$3,400</div>
+                <div class="summary-label">GLOBAL (USD)</div>
+              </div>
+              <div class="summary-item">
+                <div class="summary-value">₦0.00</div>
+                <div class="summary-label">FEES PAID</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section class="pricing-section" id="pricing">
+      <div class="container">
+        <div class="section-header pricing-header">
+          <h2 class="section-title text-white">Simple Pricing for Growing Talents</h2>
+          <p class="section-subtitle text-white-muted">Start for free, upgrade as you scale your career.</p>
+        </div>
+        <div class="pricing-grid">
+          <!-- Free Plan -->
+          <div class="pricing-card pricing-free">
+            <span class="plan-label">Free</span>
+            <div class="plan-price">
+              <span class="price-amount">₦0</span>
+              <span class="price-period">/mo</span>
+            </div>
+            <ul class="plan-features">
+              <li><span class="material-symbols-outlined check">check_circle</span> 1 Active Template</li>
+              <li><span class="material-symbols-outlined check">check_circle</span> 10 Portfolio Items</li>
+            </ul>
+            <button class="plan-btn plan-btn-outline" id="btn-free">Choose Free</button>
+          </div>
+          <!-- Pro Plan -->
+          <div class="pricing-card-wrapper">
+            <div class="pricing-glow"></div>
+            <div class="pricing-card pricing-pro">
+              <div class="popular-badge">MOST POPULAR</div>
+              <span class="plan-label plan-label-pro">Pro</span>
+              <div class="plan-price plan-price-dark">
+                <span class="price-amount price-dark">₦3,500</span>
+                <span class="price-period price-period-dark">/mo</span>
+              </div>
+              <ul class="plan-features plan-features-dark">
+                <li><span class="material-symbols-outlined check">check_circle</span> Unlimited Items</li>
+                <li><span class="material-symbols-outlined check">check_circle</span> All Premium Templates</li>
+                <li><span class="material-symbols-outlined check">check_circle</span> Custom .com Domain</li>
+                <li><span class="material-symbols-outlined check">check_circle</span> No Transaction Fees</li>
+              </ul>
+              <button class="primary-btn plan-btn-primary" id="btn-pro">Start Pro Trial</button>
+            </div>
+          </div>
+          <!-- Agency Plan -->
+          <div class="pricing-card pricing-free">
+            <span class="plan-label">Agency</span>
+            <div class="plan-price">
+              <span class="price-amount">₦9,000</span>
+              <span class="price-period">/mo</span>
+            </div>
+            <ul class="plan-features">
+              <li><span class="material-symbols-outlined check">check_circle</span> 5 Staff Accounts</li>
+              <li><span class="material-symbols-outlined check">check_circle</span> White-label Branding</li>
+              <li><span class="material-symbols-outlined check">check_circle</span> Priority Support</li>
+            </ul>
+            <button class="plan-btn plan-btn-outline" id="btn-agency">Contact Sales</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA SECTION -->
+    <section class="final-cta-section">
+      <div class="container">
+        <div class="cta-card">
+          <div class="cta-bg-gradient"></div>
+          <div class="cta-bg-blob"></div>
+          <div class="cta-grid">
+            <div class="cta-main">
+              <h2 class="cta-title">Join 100+ Creators</h2>
+              <p class="cta-desc">Get 3 months of Pro free. Secure your unique PortfolioNG username today.</p>
+              <a href="signup.html" class="cta-action-btn">Claim 3 Months Free</a>
+            </div>
+            <div class="cta-app">
+              <h4 class="cta-sub-title">GET THE APP</h4>
+              <p class="cta-sub-desc">Manage your portfolio on the go with our mobile app.</p>
+              <a href="#" class="playstore-link">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play" class="playstore-badge" loading="lazy">
+              </a>
+            </div>
+            <div class="cta-newsletter">
+              <h4 class="cta-sub-title">NEWSLETTER</h4>
+              <p class="cta-sub-desc">Weekly tips on growing your freelance business.</p>
+              <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Email address" class="newsletter-input" required aria-label="Email address for newsletter">
+                <button type="submit" class="newsletter-btn">Join</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <svg width="140" height="32" viewBox="0 0 140 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <text x="0" y="24" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="22" fill="#112340">Portfolio<tspan fill="#1D63ED">NG</tspan></text>
+          </svg>
+          <p class="footer-tagline">Empowering African creators to conquer the global market with professional tools and local integrations.</p>
+          <div class="footer-social">
+            <a href="#" class="social-icon" aria-label="Website"><span class="material-symbols-outlined">public</span></a>
+            <a href="#" class="social-icon" aria-label="Share"><span class="material-symbols-outlined">share</span></a>
+            <a href="#" class="social-icon" aria-label="Email"><span class="material-symbols-outlined">mail</span></a>
+          </div>
+        </div>
+        <div class="footer-links-group">
+          <div class="footer-col">
+            <h4 class="footer-heading">Product</h4>
+            <ul class="footer-list">
+              <li><a href="#features">Features</a></li>
+              <li><a href="#">Templates</a></li>
+              <li><a href="#pricing">Pricing</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-heading">Company</h4>
+            <ul class="footer-list">
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Blog</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-heading">Support</h4>
+            <ul class="footer-list">
+              <li><a href="#">FAQs</a></li>
+              <li><a href="#">Privacy</a></li>
+              <li><a href="#">Terms</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2026 PortfolioNG. Built for African Creators.</span>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

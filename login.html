@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | PortfolioNG</title>
+  <meta name="description" content="Log in to your PortfolioNG account. Access your professional portfolio and active leads.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="auth-page">
+    <!-- Background Glows -->
+    <div class="auth-bg-glow-1"></div>
+    <div class="auth-bg-glow-2"></div>
+
+    <main class="auth-wrapper">
+      <div class="auth-card">
+        <!-- Left Visual Panel -->
+        <div class="auth-visual">
+          <!-- Decorative Pattern -->
+          <div class="auth-visual-pattern">
+            <div class="visual-circle-1"></div>
+            <div class="visual-circle-2"></div>
+          </div>
+
+          <!-- Top Content -->
+          <div class="auth-visual-content">
+            <a href="index.html">
+              <svg class="auth-visual-logo" width="160" height="40" viewBox="0 0 160 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <text x="0" y="30" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="26" fill="#FFFFFF">Portfolio<tspan fill="#1D63ED">NG</tspan></text>
+              </svg>
+            </a>
+            <h2 class="auth-visual-title">Empowering African Creators to Reach the World.</h2>
+            <p class="auth-visual-desc">Join over 10,000 freelancers showcasing their professional excellence and landing international opportunities.</p>
+          </div>
+
+          <!-- Bottom Social Proof -->
+          <div class="auth-visual-proof">
+            <div class="auth-avatar-stack">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVPemjddbc0qPZEi0WX4ydTocx9vJNA0QAlRN9F3r8TA_ynLMKtR49osd9j2ttFY5PMkhheGPnel1wUv3DaiTgzU7cAHl8DkDR5p5aljKMgT_Z3U9iH5AWDn2DGJE-uJpLF6aWAdINoJTx1MaS-RNtOe_18tWQ75DX2bJJiCPbQpCznPPK0GRKE2Ue0JXnoNPj7apebY3q244xMzU3XR_mmdmjrc1L-kpGPS1jly_ujkshUdnobxMriQ" alt="African designer profile" loading="lazy">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAA1QOI-VafBs4y8J-1KmXHpTZgAGLveVhjxN_gMg3ZUGJAQxbYUaElrz0pyYxUbT2gwdyhd02g9jKTAk0X8dNZbMbcoNrJv7bNRvP0p24BBNF1k6OV-PwjWyT2MeVeUjDBVA-fvLKdLYrA5McvJ3RPHcU7t4et8vs5-KU47uuby3YBZSRQYfPrLP5kxx7esvqVytLQuw3-onR777EiPF6g1tSeVc4gdnTLE9OTLfVgLSJzWx3SaNTDIA" alt="African developer profile" loading="lazy">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiYpTgBaUJFokhBEX-bkHsUElS7jBgKBfhXl4v6Y-fsL-tDCSbSJ9dvj0XX_Ugn8JJAX5fdB7htyeQrc87IgXp3BvsJE-4iCeDtRQznzhj5kJTRKVX5U89HwTUdURzhYZz77vaffhb_7noiLk48UeoYW7-IYLnCPr7cJxP9fWAgxbyhU6K-91PFosEq00o-Z3ZoTf9fgCvLqWfHabHeecz2ST1R1uuDUbt_jvB73-mqdn_ZSx4BJhe8Q" alt="African creative professional" loading="lazy">
+            </div>
+            <p class="auth-trust-label">Trusted by 10k+ Freelancers</p>
+          </div>
+        </div>
+
+        <!-- Right Form Panel -->
+        <div class="auth-form-panel">
+          <a href="index.html" class="auth-mobile-logo">
+            <svg width="140" height="32" viewBox="0 0 140 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="0" y="24" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="22" fill="#112340">Portfolio<tspan fill="#1D63ED">NG</tspan></text>
+            </svg>
+          </a>
+
+          <h1 class="auth-heading">Welcome back</h1>
+          <p class="auth-subheading">Access your professional portfolio and active leads.</p>
+
+          <form class="auth-form" id="loginForm">
+            <div class="form-group">
+              <label class="form-label" for="loginEmail">Email Address</label>
+              <div class="input-wrapper">
+                <span class="material-symbols-outlined input-icon">mail</span>
+                <input class="form-input has-icon" id="loginEmail" type="email" placeholder="name@company.com" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <div class="label-row">
+                <label class="form-label" for="loginPassword">Password</label>
+                <a href="#" class="forgot-link">Forgot password?</a>
+              </div>
+              <div class="input-wrapper">
+                <span class="material-symbols-outlined input-icon">lock</span>
+                <input class="form-input has-icon" id="loginPassword" type="password" placeholder="••••••••" required>
+                <button type="button" class="password-toggle" aria-label="Toggle password visibility">
+                  <span class="material-symbols-outlined">visibility</span>
+                </button>
+              </div>
+            </div>
+
+            <button type="submit" class="auth-submit-btn" id="loginBtn">Login</button>
+          </form>
+
+          <div class="auth-divider">
+            <div class="auth-divider-line"></div>
+            <span class="auth-divider-text">Or continue with</span>
+            <div class="auth-divider-line"></div>
+          </div>
+
+          <div class="social-auth-grid">
+            <button class="social-auth-btn" type="button" id="googleLogin">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBf1-0o-fJJK8mHvO_OLx8IlNilfQ1g-4nIS-aWWVWwOtwREOLqJf6vDmrRQkAjBwQtLLzIpWMOrZKVrrAGnQhUehWviot4Xt04Z6wDPJP-Wf5_jGNhvnqzSCJz8j0YSVqneWIXn3yumVLWPQBN8LBj8HojWHSiLYVDBzccDWqnP4TdrBEcLgsjh1qPGUCkIJS_Z_s5-ZFCU45En2lc-8WVRK2jqbghmnzngmrfSMp6U2TTMJNO-BPmsg" alt="Google logo">
+              Google
+            </button>
+            <button class="social-auth-btn" type="button" id="facebookLogin">
+              <span class="material-symbols-outlined" style="color: #1877F2; font-variation-settings: 'FILL' 1;">face_nod</span>
+              Facebook
+            </button>
+          </div>
+
+          <p class="auth-switch">
+            Don't have an account? <a href="signup.html">Create an account</a>
+          </p>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <footer class="auth-footer" style="background: transparent; border: none; margin-top: 32px;">
+        <div class="auth-footer-inner">
+          <p class="auth-footer-copy">© 2026 PortfolioNG. Built for African Creators.</p>
+          <div class="auth-footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Help Center</a>
+          </div>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

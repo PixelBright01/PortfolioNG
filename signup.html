@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up | PortfolioNG</title>
+  <meta name="description" content="Create your PortfolioNG account. Start building your professional portfolio today and reach clients across Africa and beyond.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="auth-page">
+    <!-- Background Glows -->
+    <div class="auth-bg-glow-1" style="background: rgba(29, 99, 237, 0.15);"></div>
+    <div class="auth-bg-glow-2" style="background: rgba(17, 35, 64, 0.05);"></div>
+
+    <main class="auth-wrapper" style="max-width: 1200px;">
+      <div class="auth-card" style="min-height: 0;">
+        <!-- Left Visual Panel — Portfolio Showcase -->
+        <div class="auth-visual" style="background: var(--deep-navy);">
+          <!-- Decorative Blobs -->
+          <div style="position: absolute; top: -96px; left: -96px; width: 384px; height: 384px; background: rgba(29, 99, 237, 0.2); border-radius: 50%; filter: blur(48px); pointer-events: none;"></div>
+          <div style="position: absolute; bottom: -96px; right: -96px; width: 384px; height: 384px; background: rgba(29, 99, 237, 0.1); border-radius: 50%; filter: blur(48px); pointer-events: none;"></div>
+
+          <div style="position: relative; z-index: 1; flex: 1; display: flex; flex-direction: column; justify-content: center;">
+            <!-- Portfolio Showcase Card -->
+            <div class="showcase-card">
+              <div class="showcase-profile">
+                <div class="showcase-avatar">
+                  <span class="material-symbols-outlined">person</span>
+                </div>
+                <div>
+                  <p class="showcase-name">Adesola K.</p>
+                  <p class="showcase-role">Visual Designer • Lagos</p>
+                </div>
+              </div>
+              <div class="showcase-grid">
+                <div class="showcase-img-cell">
+                  <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXhOMNgANpgzbqLVNZrLRmvQYwOZ6Nd2rDH38KRL_3PfslHFAsavu2_GK7DHFKEJKqWG-SranGxYRc67uu9YM7CxPk4VGVn9mbGWkOO124GNNGLGPgVob-oWWlYviJyvEJuH7S7W86WpYWxqi8EKddLQNCPLIBZzOObLhEyRNKyphJqwEtioKQg5TBIezdaPOSDQc548hzfjyNofrVVSC-Rv0ZomCsIMOhz92lrvv3EQaho_dwGuRAaA" alt="Portfolio work sample" loading="lazy">
+                </div>
+                <div class="showcase-info-stack">
+                  <div class="showcase-badge">
+                    <p class="showcase-badge-label">NEW PROJECT</p>
+                    <p class="showcase-badge-title">Brand Identity 2024</p>
+                  </div>
+                  <div class="showcase-avatars">
+                    <div class="showcase-avatars-row">
+                      <div style="background: var(--on-surface-variant);"></div>
+                      <div style="background: var(--primary);"></div>
+                      <div style="background: var(--surface-variant);"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="showcase-engagement">
+                  <div>
+                    <p class="engagement-label">Engagement Rate</p>
+                    <p class="engagement-value">+124%</p>
+                  </div>
+                  <div class="engagement-icon">
+                    <span class="material-symbols-outlined" style="color: #fff;">trending_up</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Text Below Card -->
+            <div class="auth-visual-headline">
+              <h2>Empowering African Creators</h2>
+              <p>Join 10,000+ designers, writers, and developers building their global presence from the continent.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Form Panel -->
+        <div class="auth-form-panel" style="overflow-y: auto;">
+          <!-- Mobile Logo -->
+          <div style="margin-bottom: var(--space-lg); display: flex; flex-direction: column; align-items: center;">
+            <a href="index.html" class="auth-mobile-logo" style="display: block;">
+              <svg width="140" height="32" viewBox="0 0 140 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <text x="0" y="24" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="22" fill="#112340">Portfolio<tspan fill="#1D63ED">NG</tspan></text>
+              </svg>
+            </a>
+          </div>
+
+          <div style="margin-bottom: var(--space-lg);">
+            <a href="index.html" style="display: none;" class="signup-desktop-logo">
+              <svg width="140" height="32" viewBox="0 0 140 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <text x="0" y="24" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="22" fill="#112340">Portfolio<tspan fill="#1D63ED">NG</tspan></text>
+              </svg>
+            </a>
+          </div>
+
+          <h1 class="auth-heading">Create your account</h1>
+          <p class="auth-subheading">Start building your professional portfolio today.</p>
+
+          <form class="auth-form" id="signupForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="firstName">First Name</label>
+                <input class="form-input" id="firstName" type="text" placeholder="Adesola" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="lastName">Last Name</label>
+                <input class="form-input" id="lastName" type="text" placeholder="Kalu" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="signupEmail">Email Address</label>
+              <input class="form-input" id="signupEmail" type="email" placeholder="adesola@creator.com" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="signupPassword">Password</label>
+              <div class="input-wrapper">
+                <input class="form-input" id="signupPassword" type="password" placeholder="••••••••" required>
+                <button type="button" class="password-toggle" aria-label="Toggle password visibility">
+                  <span class="material-symbols-outlined">visibility</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="terms-check">
+              <input type="checkbox" id="terms">
+              <label for="terms">
+                I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.
+              </label>
+            </div>
+
+            <button type="submit" class="auth-submit-btn" id="signupBtn">
+              Create Account
+              <span class="material-symbols-outlined" style="animation: none; vertical-align: middle; margin-left: 4px;">arrow_forward</span>
+            </button>
+
+            <!-- Divider -->
+            <div class="auth-divider">
+              <div class="auth-divider-line"></div>
+              <span class="auth-divider-text">OR CONTINUE WITH</span>
+              <div class="auth-divider-line"></div>
+            </div>
+
+            <!-- Social Auth -->
+            <div style="display: flex; flex-direction: column; gap: var(--space-sm);">
+              <button class="social-auth-btn" type="button" style="width: 100%;" id="googleSignup">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2aoLJvio8JLuD7NUACaQsY3GkERWrjkaRknzG5HCrigh3tM1dj7zNlZ0EY1t1oeaRrjnMkaFthLbbQIC3Z2CBU1cvVQku-opN477jXEoDV2iqYD9TZAECxtwBKULOZfRzlgIImXyTk--FHI5uedI57CLy07uG1FFk4CGtXXGpF7icX4RG2AM8M6XjRZ2-ZD0dudt1DxdyE6aiwC_ZNEeI3ThE66aEDyst-WzB3Jv2TLXyU2GQwf9Axw" alt="Google logo">
+                Sign up with Google
+              </button>
+            </div>
+
+            <!-- Login Link -->
+            <p class="auth-switch" style="margin-top: var(--space-md);">
+              Already have an account? <a href="login.html">Log In</a>
+            </p>
+          </form>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <footer class="auth-footer" style="background: transparent; border: none; margin-top: 32px;">
+        <div class="auth-footer-inner">
+          <p class="auth-footer-copy">© 2026 PortfolioNG. Built for African Creators.</p>
+          <div class="auth-footer-links">
+            <a href="#">Help Center</a>
+            <a href="#">Contact Support</a>
+          </div>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
